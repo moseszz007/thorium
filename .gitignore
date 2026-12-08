@@ -48,3 +48,7 @@ Thorium_squashfs-root/
 # Python bytecode and cache directories.
 __pycache__/
 *.py[cod]
+
+# Node.js tooling for the Windows 11 icon generator.
+node_modules/
+tools/win11_icons/out/

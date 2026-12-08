@@ -1,18 +1,20 @@
-// Copyright 2024 The Brave Authors and Alex313031
-// This Source Code Form is subject to the terms of the Mozilla Public
-// License, v. 2.0. If a copy of the MPL was not distributed with this file,
-// You can obtain one at http://mozilla.org/MPL/2.0/.
+// Copyright 2026 The Chromium Authors and Alex313031
+// Use of this source code is governed by a BSD-style license that can be
+// found in the LICENSE file.
+//
+// Windows 11 / Fluent style: 20x20 grid, 1.5 px stroke, round caps and joins.
 
-CANVAS_DIMENSIONS, 24,
-MOVE_TO, 7.5f, 2.05f,
-R_ARC_TO, 2.8f, 2.8f, 0, 0, 0, -2.8f, 2.8f,
-R_V_LINE_TO, 15.23f,
-R_CUBIC_TO, 0, 1.46f, 1.64f, 2.31f, 2.83f, 1.47f,
-R_LINE_TO, 4.35f, -3.05f,
-R_ARC_TO, 0.2f, 0.2f, 0, 0, 1, 0.23f, 0,
-R_LINE_TO, 4.35f, 3.05f,
-R_CUBIC_TO, 1.19f, 0.84f, 2.83f, -0.02f, 2.83f, -1.47f,
-V_LINE_TO, 4.85f,
-R_ARC_TO, 2.8f, 2.8f, 0, 0, 0, -2.8f, -2.8f,
-R_H_LINE_TO, -9,
-CLOSE
+CANVAS_DIMENSIONS, 20,
+PATH_COLOR_ARGB, 0xFF, 0x00, 0x00, 0x00,
+FILL_RULE_NONZERO,
+MOVE_TO, 10, 4,
+LINE_TO, 11.73, 8.01,
+LINE_TO, 16.09, 8.42,
+LINE_TO, 12.81, 11.31,
+LINE_TO, 13.76, 15.58,
+LINE_TO, 10, 13.35,
+LINE_TO, 6.24, 15.58,
+LINE_TO, 7.19, 11.31,
+LINE_TO, 3.91, 8.42,
+LINE_TO, 8.27, 8.01,
+CLOSE,

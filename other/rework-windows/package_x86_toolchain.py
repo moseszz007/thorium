@@ -83,7 +83,9 @@ def main():
             os.link(packed, dest)
         except FileExistsError:
             if tree_hash(dest) != sha:
-                raise ValueError(f"A different toolchain already exists at {dest}")
+                raise ValueError(
+                    f"A different toolchain already exists at {dest}"
+                ) from None
         print(dest.resolve())
 
 

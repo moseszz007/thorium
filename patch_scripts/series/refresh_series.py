@@ -215,7 +215,6 @@ def main(argv: list[str]) -> int:
                 errors="replace",
                 capture_output=True,
             )
-            output = f"{result.stdout}{result.stderr}"
             if result.returncode != 0:
                 if result.stdout:
                     print(result.stdout, end="")

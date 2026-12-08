@@ -377,7 +377,9 @@ def packaging_lock(binaries: Path) -> Iterator[None]:
             shutil.rmtree(lock)
         except OSError as error:
             if sys.exc_info()[0] is None:
-                raise PakBuildError(f"could not remove packaging lock {lock}: {error}")
+                raise PakBuildError(
+                    f"could not remove packaging lock {lock}: {error}"
+                ) from error
             print(
                 f"warning: could not remove packaging lock {lock}: {error}",
                 file=sys.stderr,

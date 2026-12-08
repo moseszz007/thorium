@@ -1,0 +1,9 @@
+{
+  "name": "thorium-win11-icons",
+  "private": true,
+  "type": "module",
+  "description": "Generator for the Windows 11 / Fluent thin icon set used by Thorium.",
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}

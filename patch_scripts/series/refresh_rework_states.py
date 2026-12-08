@@ -142,7 +142,7 @@ def replay(tree, profile, stage):
     rework.apply_layer(stage, regular, paths, paths, rework=False)
     ordinary = {p: sha(stage / p) for p in paths}
     rework.apply_layer(stage, donors, paths, paths, rework=True)
-    for (expected, filename), repair in zip(rework.REPAIRS, repairs):
+    for (expected, filename), repair in zip(rework.REPAIRS, repairs, strict=False):
         for name, old_sha in expected.items():
             actual = sha(stage / name)
             if actual != old_sha:

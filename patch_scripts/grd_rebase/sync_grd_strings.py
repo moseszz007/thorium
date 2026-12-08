@@ -741,7 +741,11 @@ def apply_message_replacements(
             updated_contents[chromium_path] = contents
             continue
 
-        def replace_match(match: re.Match[str]) -> str:
+        def replace_match(
+            match: re.Match[str],
+            chromium_path: str = chromium_path,
+            allowed_ids: set[str] = allowed_ids,
+        ) -> str:
             attrs, body = match.groups()
             name_match = MESSAGE_NAME_RE.search(attrs)
             if not name_match:
@@ -1530,4 +1534,4 @@ if __name__ == "__main__":
         raise SystemExit(main())
     except (OSError, ValueError, SyntaxError, ET.ParseError) as error:
         print(f"error: {error}", file=sys.stderr)
-        raise SystemExit(1)
+        raise SystemExit(1) from None
