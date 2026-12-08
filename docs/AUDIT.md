@@ -91,9 +91,7 @@ how each glyph was checked without building Chromium.
 
 ### Not converted yet
 
-`incognito*`, `info`, `science`, `sad_tab`, `media_toolbar*`, `cookie*`,
-`volume_*`, `http`, `find_in_page`, `arrow_drop_down`, `back_to_tab` and the
-`*_old_thorium` legacy variants still use the previous artwork.
+`incognito*`, `info`, `science`, `sad_tab`, `media_toolbar*`, `cookie*`, `http`\nand the `*_old_thorium` legacy variants still use the previous artwork.
 
 ## Known limitations
 

@@ -136,6 +136,44 @@ const ICONS = {
     })(),
   },
   browser_tools: { color: "blue", fill: true, body: dots([4.7, 10, 15.3], 10) },
+  volume_up: {
+    color: "blue",
+    body: [
+      polyline([[4.2, 8.1], [6.7, 8.1], [10, 5.2], [10, 14.8], [6.7, 11.9], [4.2, 11.9], [4.2, 8.1]]),
+      arc(10, 10, 2.9, -52, 52),
+      arc(10, 10, 5.1, -48, 48),
+    ].join("\n"),
+  },
+  volume_off: {
+    color: "blue",
+    body: [
+      polyline([[4.2, 8.1], [6.7, 8.1], [10, 5.2], [10, 14.8], [6.7, 11.9], [4.2, 11.9], [4.2, 8.1]]),
+      polyline([[12.4, 7.6], [16.4, 12.4]]),
+      polyline([[16.4, 7.6], [12.4, 12.4]]),
+    ].join("\n"),
+  },
+  back_to_tab: {
+    color: "blue",
+    body: [
+      polyline([[10.6, 5.4], [15.2, 5.4], [15.6, 5.8], [15.6, 14.2], [15.2, 14.6], [10.6, 14.6]]),
+      polyline([[4.4, 10], [12.6, 10]]),
+      polyline([[8.6, 6.4], [12.2, 10], [8.6, 13.6]]),
+    ].join("\n"),
+  },
+  find_in_page: {
+    color: "blue",
+    body: [
+      arc(9.4, 9.4, 4.4, 0, 360),
+      polyline([[12.6, 12.6], [15.8, 15.8]]),
+      polyline([[7.2, 7.6], [11.6, 7.6]]),
+      polyline([[7.2, 10.6], [10.4, 10.6]]),
+    ].join("\n"),
+  },
+  arrow_drop_down: {
+    color: "black",
+    fill: true,
+    body: "MOVE_TO, 6.2, 8.4,\nLINE_TO, 13.8, 8.4,\nLINE_TO, 10, 12.6,\nCLOSE,",
+  },
 };
 
 await mkdir(new URL("./out/", import.meta.url), { recursive: true });
