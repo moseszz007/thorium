@@ -100,3 +100,6 @@ how each glyph was checked without building Chromium.
 * `setup.py` and `version.py` require Python 3.11+, this machine has 3.10.6.
 * Sub-module patches (`third_party/ffmpeg`, `v8`, `third_party/angle`, ...)
   were only syntax-checked.
+
+![Windows 11 icon set](imgs/win11_icons.png)
+
